@@ -186,7 +186,7 @@
     var wrap = $("#bonsai");
     if (!wrap) return;
     function go() {
-      import("/assets/sakura.js")
+      import("/assets/sakura.js?v=20261221")
         .then(function (m) { m.mount(wrap); })
         .catch(function () { /* keep the 2D tree */ });
     }
