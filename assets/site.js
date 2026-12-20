@@ -106,8 +106,10 @@
     var DATA = {
       lang: { t: "Languages", items: ["Python", "Java", "Kotlin", "TypeScript", "JavaScript", "SQL"] },
       ai: { t: "AI / Agents", items: ["Google ADK", "Multi-agent orchestration", "AG-UI", "A2UI", "A2A", "MCP", "RAG", "Vector DBs", "Mastra", "Koog"] },
-      backend: { t: "Backend & Infra", items: ["FastAPI", "Spring Boot / WebFlux", "Node.js", "Kafka", "Redis", "PostgreSQL", "MongoDB", "SSE", "WebSockets", "Kubernetes", "Helm", "GitOps", "AWS", "Distributed systems", "System design"] },
-      front: { t: "Frontend", items: ["React", "Next.js", "TypeScript"] }
+      backend: { t: "Backend", items: ["FastAPI", "Spring Boot / WebFlux", "Node.js", "Kafka", "Redis", "PostgreSQL", "MongoDB", "SSE", "WebSockets", "REST"] },
+      front: { t: "Frontend", items: ["React", "Next.js", "TypeScript"] },
+      cloud: { t: "Cloud & DevOps", items: ["Kubernetes", "Helm", "GitOps (ArgoCD)", "Docker", "AWS", "GitLab CI", "Prometheus", "Grafana"] },
+      core: { t: "Core", items: ["Distributed systems", "System design", "Caching", "Circuit breakers", "Idempotency", "Rate limiting", "OpenTelemetry"] }
     };
 
     function petals(node) {

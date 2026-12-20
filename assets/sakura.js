@@ -9,14 +9,16 @@ import * as THREE from "./vendor/three.module.min.js";   // three r170, vendored
 
 const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const V3 = THREE.Vector3;
-const KEYS = ["backend", "ai", "lang", "front"];
+const KEYS = ["backend", "ai", "lang", "front", "cloud", "core"];
 
-// four scaffold limbs, one per skill group. az/el in degrees.
+// six scaffold limbs, one per skill group. az/el in degrees.
 const LIMBS = [
   { key: "backend", t: 0.64, az: 118, el: 16, len: 1.22, r: 0.15 },
   { key: "ai",      t: 0.70, az: 18,  el: 15, len: 1.26, r: 0.15 },
   { key: "lang",    t: 0.88, az: 205, el: 36, len: 1.02, r: 0.12 },
-  { key: "front",   t: 1.00, az: 292, el: 40, len: 1.02, r: 0.12 }
+  { key: "front",   t: 1.00, az: 292, el: 40, len: 1.02, r: 0.12 },
+  { key: "cloud",   t: 0.78, az: 68,  el: 26, len: 1.10, r: 0.13 },
+  { key: "core",    t: 0.82, az: 248, el: 24, len: 1.10, r: 0.13 }
 ];
 
 /* ---------- small helpers ---------- */
@@ -112,7 +114,7 @@ function petalGeo() {
 /* ---------- the tree ---------- */
 function growTree() {
   const bark = [];
-  const anchors = { backend: [], ai: [], lang: [], front: [] };
+  const anchors = Object.fromEntries(KEYS.map((k) => [k, []]));
 
   // trunk, with a little S-bend
   const trunk = branch([
