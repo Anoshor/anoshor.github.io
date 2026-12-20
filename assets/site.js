@@ -104,10 +104,10 @@
     var open = null;
 
     var DATA = {
-      lang: { t: "Languages", items: ["Java", "Python", "JavaScript", "C/C++", "SQL"] },
-      ai: { t: "AI / ML", items: ["Agentic AI", "LLMs", "Model Context Protocol", "A2A", "Generative AI", "Hugging Face Transformers", "PyTorch", "TensorFlow", "NLP", "OpenCV"] },
-      backend: { t: "Backend & Platform", items: ["Spring Boot", "Microservices", "REST APIs", "Docker", "AWS", "Jenkins", "Git", "Jira"] },
-      front: { t: "Frontend", items: ["React.js", "Next.js", "HTML / CSS"] }
+      lang: { t: "Languages", items: ["Python", "Java", "Kotlin", "TypeScript", "JavaScript", "SQL"] },
+      ai: { t: "AI / Agents", items: ["Google ADK", "Multi-agent orchestration", "AG-UI", "A2UI", "A2A", "MCP", "RAG", "Vector DBs", "Mastra", "Koog"] },
+      backend: { t: "Backend & Infra", items: ["FastAPI", "Spring Boot / WebFlux", "Node.js", "Kafka", "Redis", "PostgreSQL", "MongoDB", "SSE", "WebSockets", "Kubernetes", "Helm", "GitOps", "AWS", "Distributed systems", "System design"] },
+      front: { t: "Frontend", items: ["React", "Next.js", "TypeScript"] }
     };
 
     function petals(node) {
